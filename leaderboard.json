@@ -1,246 +1,246 @@
 {
     "league_name": "Feni-tasy Premier League \ud83c\udf79\u26bd",
-    "last_updated": "19 December 2026 02:58",
+    "last_updated": "19 December 2026 16:12",
     "overall": [
         {
             "rank": 1,
-            "manager": "Alister Godinho",
-            "team": "BoomBoy",
-            "points": 929
+            "manager": "Nestor Dsilva",
+            "team": "Take It Eze",
+            "points": 963
         },
         {
             "rank": 2,
-            "manager": "Belinda D Souza",
-            "team": "FC Unbothered \ufffd",
-            "points": 928
+            "manager": "Alister Godinho",
+            "team": "BoomBoy",
+            "points": 952
         },
         {
             "rank": 3,
-            "manager": "Nestor Dsilva",
-            "team": "Take It Eze",
-            "points": 917
+            "manager": "Belinda D Souza",
+            "team": "FC Unbothered \ufffd",
+            "points": 952
         },
         {
             "rank": 4,
             "manager": "granville braganza",
             "team": "A350",
-            "points": 904
+            "points": 936
         },
         {
             "rank": 5,
             "manager": "orvil matos",
             "team": "Relegation Loading..",
-            "points": 901
+            "points": 919
         },
         {
             "rank": 6,
             "manager": "Eurico Viegas",
             "team": "Sandlole FC",
-            "points": 885
+            "points": 917
         },
         {
             "rank": 7,
             "manager": "Lynaldo Costa",
             "team": "Pitu Echelons",
-            "points": 876
+            "points": 909
         },
         {
             "rank": 8,
             "manager": "Cliffton Barbosa",
             "team": "CSB UTD",
-            "points": 875
+            "points": 906
         },
         {
             "rank": 9,
-            "manager": "Rozwin Antao",
-            "team": "Change the Name",
-            "points": 871
+            "manager": "Binod Dahal",
+            "team": "Everest XI",
+            "points": 906
         },
         {
             "rank": 10,
             "manager": "Jason Fernandes",
             "team": "Bruno Give Me Rice",
-            "points": 866
+            "points": 897
         },
         {
             "rank": 11,
-            "manager": "Adrino Fernandes",
-            "team": "BiG BaNaNa's",
-            "points": 866
+            "manager": "Rozwin Antao",
+            "team": "Change the Name",
+            "points": 893
         },
         {
             "rank": 12,
-            "manager": "Glen sequeira",
-            "team": "GFS United",
-            "points": 863
+            "manager": "Kevin Almeida",
+            "team": "Ke-Win de Blue",
+            "points": 891
         },
         {
             "rank": 13,
-            "manager": "Kevin Almeida",
-            "team": "Ke-Win de Blue",
-            "points": 861
+            "manager": "Glen sequeira",
+            "team": "GFS United",
+            "points": 891
         },
         {
             "rank": 14,
-            "manager": "Binod Dahal",
-            "team": "Everest XI",
-            "points": 860
+            "manager": "Adrino Fernandes",
+            "team": "BiG BaNaNa's",
+            "points": 889
         },
         {
             "rank": 15,
-            "manager": "Kevin Fernandes",
-            "team": "Myles Ahead",
-            "points": 849
+            "manager": "Clint Luis",
+            "team": "Puchu XI",
+            "points": 880
         },
         {
             "rank": 16,
-            "manager": "Clint Luis",
-            "team": "Puchu XI",
-            "points": 843
+            "manager": "Kevin Fernandes",
+            "team": "Myles Ahead",
+            "points": 877
         },
         {
             "rank": 17,
             "manager": "Valdivia Rose Braganza",
             "team": "Bend it like Bazinga",
-            "points": 836
+            "points": 867
         },
         {
             "rank": 18,
-            "manager": "Fenzier Gomes",
-            "team": "WOLF PACK",
-            "points": 833
+            "manager": "Pelvino Da costa",
+            "team": "glory glory manutd..",
+            "points": 860
         },
         {
             "rank": 19,
-            "manager": "Pelvino Da costa",
-            "team": "glory glory manutd..",
-            "points": 825
+            "manager": "Fenzier Gomes",
+            "team": "WOLF PACK",
+            "points": 853
         },
         {
             "rank": 20,
-            "manager": "jericho Fernandes",
-            "team": "Anonymous XI",
-            "points": 815
+            "manager": "Aldridge Samuel",
+            "team": "Bruno Dos Tres",
+            "points": 851
         },
         {
             "rank": 21,
-            "manager": "Aldridge Samuel",
-            "team": "Bruno Dos Tres",
-            "points": 811
+            "manager": "Dylan Miranda",
+            "team": "404 Root",
+            "points": 837
         },
         {
             "rank": 22,
-            "manager": "Dylan Miranda",
-            "team": "404 Root",
-            "points": 811
+            "manager": "jericho Fernandes",
+            "team": "Anonymous XI",
+            "points": 836
         },
         {
             "rank": 23,
-            "manager": "Jonathan Fernandes",
-            "team": "CypriotUzzo",
-            "points": 806
+            "manager": "Irish Viegas",
+            "team": "Dai Dai",
+            "points": 827
         },
         {
             "rank": 24,
-            "manager": "Darwin Fernandes",
-            "team": "ElectroB\u00f9zz",
-            "points": 803
+            "manager": "Myron Almeida",
+            "team": "Sweet As Kiwis",
+            "points": 825
         },
         {
             "rank": 25,
-            "manager": "Irish Viegas",
-            "team": "Dai Dai",
-            "points": 802
+            "manager": "Darwin Fernandes",
+            "team": "ElectroB\u00f9zz",
+            "points": 820
         },
         {
             "rank": 26,
-            "manager": "Vivancio Dias",
-            "team": "cauliflower",
-            "points": 794
+            "manager": "Jonathan Fernandes",
+            "team": "CypriotUzzo",
+            "points": 816
         },
         {
             "rank": 27,
-            "manager": "Myron Almeida",
-            "team": "Sweet As Kiwis",
-            "points": 789
+            "manager": "Xerino Pereira",
+            "team": "Pereira 11",
+            "points": 814
         },
         {
             "rank": 28,
-            "manager": "Xerino Pereira",
-            "team": "Pereira 11",
-            "points": 788
+            "manager": "Nathan Rebelo",
+            "team": "Island Boy",
+            "points": 810
         },
         {
             "rank": 29,
-            "manager": "Nathan Rebelo",
-            "team": "Island Boy",
-            "points": 784
+            "manager": "Vivancio Dias",
+            "team": "cauliflower",
+            "points": 807
         },
         {
             "rank": 30,
             "manager": "Agnel D",
             "team": "Agnelo",
-            "points": 774
+            "points": 797
         },
         {
             "rank": 31,
             "manager": "Savio Fernandes",
             "team": "Gunners-Champions14",
-            "points": 765
+            "points": 795
         },
         {
             "rank": 32,
             "manager": "Shaina Silveira",
             "team": "No more pep talks",
-            "points": 749
+            "points": 761
         },
         {
             "rank": 33,
-            "manager": "Ramiro Rodrigues",
-            "team": "nunu boys",
-            "points": 743
+            "manager": "clyde dias",
+            "team": "ForBetoOrForWirtz \ufffd",
+            "points": 758
         },
         {
             "rank": 34,
-            "manager": "Alister Costa",
-            "team": "GoalDigg3rs!\ufffd",
-            "points": 732
+            "manager": "Ramiro Rodrigues",
+            "team": "nunu boys",
+            "points": 754
         },
         {
             "rank": 35,
-            "manager": "clyde dias",
-            "team": "ForBetoOrForWirtz \ufffd",
-            "points": 724
+            "manager": "Alister Costa",
+            "team": "GoalDigg3rs!\ufffd",
+            "points": 748
         },
         {
             "rank": 36,
-            "manager": "Terancio Fernandes",
-            "team": "MI.RA.KA 11",
-            "points": 716
+            "manager": "Cancio Fernandes",
+            "team": "x Merc Benzo x",
+            "points": 741
         },
         {
             "rank": 37,
-            "manager": "Cancio Fernandes",
-            "team": "x Merc Benzo x",
-            "points": 711
+            "manager": "Terancio Fernandes",
+            "team": "MI.RA.KA 11",
+            "points": 717
         },
         {
             "rank": 38,
             "manager": "Tyrus Dsouza",
             "team": "Ha-Cunha Matata",
-            "points": 662
+            "points": 671
         },
         {
             "rank": 39,
             "manager": "Petron Fernandes",
             "team": "Skulldustz",
-            "points": 622
+            "points": 646
         },
         {
             "rank": 40,
             "manager": "Elroy Pereira",
             "team": "Elroy 01",
-            "points": 598
+            "points": 605
         }
     ],
     "months": {
@@ -1168,26 +1168,6 @@
                 "rank": 14
             },
             {
-                "manager": "Alister Godinho",
-                "team": "BoomBoy",
-                "points": 176,
-                "gameweeks": [
-                    {
-                        "gameweek": 3,
-                        "points": 44
-                    },
-                    {
-                        "gameweek": 4,
-                        "points": 92
-                    },
-                    {
-                        "gameweek": 5,
-                        "points": 40
-                    }
-                ],
-                "rank": 15
-            },
-            {
                 "manager": "Nestor Dsilva",
                 "team": "Take It Eze",
                 "points": 176,
@@ -1203,6 +1183,26 @@
                     {
                         "gameweek": 5,
                         "points": 32
+                    }
+                ],
+                "rank": 15
+            },
+            {
+                "manager": "Alister Godinho",
+                "team": "BoomBoy",
+                "points": 176,
+                "gameweeks": [
+                    {
+                        "gameweek": 3,
+                        "points": 44
+                    },
+                    {
+                        "gameweek": 4,
+                        "points": 92
+                    },
+                    {
+                        "gameweek": 5,
+                        "points": 40
                     }
                 ],
                 "rank": 16
@@ -3092,26 +3092,6 @@
                 "rank": 22
             },
             {
-                "manager": "Vivancio Dias",
-                "team": "cauliflower",
-                "points": 142,
-                "gameweeks": [
-                    {
-                        "gameweek": 10,
-                        "points": 50
-                    },
-                    {
-                        "gameweek": 11,
-                        "points": 37
-                    },
-                    {
-                        "gameweek": 12,
-                        "points": 55
-                    }
-                ],
-                "rank": 23
-            },
-            {
                 "manager": "Nathan Rebelo",
                 "team": "Island Boy",
                 "points": 142,
@@ -3127,6 +3107,26 @@
                     {
                         "gameweek": 12,
                         "points": 73
+                    }
+                ],
+                "rank": 23
+            },
+            {
+                "manager": "Vivancio Dias",
+                "team": "cauliflower",
+                "points": 142,
+                "gameweeks": [
+                    {
+                        "gameweek": 10,
+                        "points": 50
+                    },
+                    {
+                        "gameweek": 11,
+                        "points": 37
+                    },
+                    {
+                        "gameweek": 12,
+                        "points": 55
                     }
                 ],
                 "rank": 24
@@ -3469,6 +3469,10 @@
                     {
                         "gameweek": 15,
                         "points": 80
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 1
@@ -3489,6 +3493,10 @@
                     {
                         "gameweek": 15,
                         "points": 68
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 2
@@ -3509,6 +3517,10 @@
                     {
                         "gameweek": 15,
                         "points": 64
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 3
@@ -3529,6 +3541,10 @@
                     {
                         "gameweek": 15,
                         "points": 67
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 4
@@ -3549,6 +3565,10 @@
                     {
                         "gameweek": 15,
                         "points": 68
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 5
@@ -3569,6 +3589,10 @@
                     {
                         "gameweek": 15,
                         "points": 65
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 6
@@ -3589,6 +3613,10 @@
                     {
                         "gameweek": 15,
                         "points": 69
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 7
@@ -3609,6 +3637,10 @@
                     {
                         "gameweek": 15,
                         "points": 57
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 8
@@ -3629,6 +3661,10 @@
                     {
                         "gameweek": 15,
                         "points": 68
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 9
@@ -3649,6 +3685,10 @@
                     {
                         "gameweek": 15,
                         "points": 66
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 10
@@ -3669,6 +3709,10 @@
                     {
                         "gameweek": 15,
                         "points": 68
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 11
@@ -3689,6 +3733,10 @@
                     {
                         "gameweek": 15,
                         "points": 80
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 12
@@ -3709,6 +3757,10 @@
                     {
                         "gameweek": 15,
                         "points": 43
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 13
@@ -3729,6 +3781,10 @@
                     {
                         "gameweek": 15,
                         "points": 59
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 14
@@ -3749,6 +3805,10 @@
                     {
                         "gameweek": 15,
                         "points": 69
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 15
@@ -3769,6 +3829,10 @@
                     {
                         "gameweek": 15,
                         "points": 49
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 16
@@ -3789,6 +3853,10 @@
                     {
                         "gameweek": 15,
                         "points": 61
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 17
@@ -3809,6 +3877,10 @@
                     {
                         "gameweek": 15,
                         "points": 58
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 18
@@ -3829,6 +3901,10 @@
                     {
                         "gameweek": 15,
                         "points": 70
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 19
@@ -3849,6 +3925,10 @@
                     {
                         "gameweek": 15,
                         "points": 56
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 20
@@ -3869,6 +3949,10 @@
                     {
                         "gameweek": 15,
                         "points": 74
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 21
@@ -3889,6 +3973,10 @@
                     {
                         "gameweek": 15,
                         "points": 57
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 22
@@ -3909,6 +3997,10 @@
                     {
                         "gameweek": 15,
                         "points": 40
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 23
@@ -3929,6 +4021,10 @@
                     {
                         "gameweek": 15,
                         "points": 51
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 24
@@ -3949,6 +4045,10 @@
                     {
                         "gameweek": 15,
                         "points": 62
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 25
@@ -3969,6 +4069,10 @@
                     {
                         "gameweek": 15,
                         "points": 49
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 26
@@ -3989,6 +4093,10 @@
                     {
                         "gameweek": 15,
                         "points": 88
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 27
@@ -4009,6 +4117,10 @@
                     {
                         "gameweek": 15,
                         "points": 54
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 28
@@ -4029,6 +4141,10 @@
                     {
                         "gameweek": 15,
                         "points": 57
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 29
@@ -4049,6 +4165,10 @@
                     {
                         "gameweek": 15,
                         "points": 50
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 30
@@ -4069,6 +4189,10 @@
                     {
                         "gameweek": 15,
                         "points": 48
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 31
@@ -4089,6 +4213,10 @@
                     {
                         "gameweek": 15,
                         "points": 45
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 32
@@ -4109,6 +4237,10 @@
                     {
                         "gameweek": 15,
                         "points": 47
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 33
@@ -4129,6 +4261,10 @@
                     {
                         "gameweek": 15,
                         "points": 68
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 34
@@ -4149,6 +4285,10 @@
                     {
                         "gameweek": 15,
                         "points": 50
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 35
@@ -4169,6 +4309,10 @@
                     {
                         "gameweek": 15,
                         "points": 39
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 36
@@ -4189,6 +4333,10 @@
                     {
                         "gameweek": 15,
                         "points": 59
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 37
@@ -4209,6 +4357,10 @@
                     {
                         "gameweek": 15,
                         "points": 50
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 38
@@ -4229,6 +4381,10 @@
                     {
                         "gameweek": 15,
                         "points": 32
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 39
@@ -4249,6 +4405,10 @@
                     {
                         "gameweek": 15,
                         "points": 31
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 0
                     }
                 ],
                 "rank": 40
