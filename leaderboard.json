@@ -1,6 +1,6 @@
 {
     "league_name": "Feni-tasy Premier League \ud83c\udf79\u26bd",
-    "last_updated": "26 December 2026 03:43",
+    "last_updated": "26 December 2026 12:04",
     "overall": [
         {
             "rank": 1,
@@ -12,7 +12,7 @@
             "rank": 2,
             "manager": "Nestor Dsilva",
             "team": "Take It Eze",
-            "points": 1014
+            "points": 1010
         },
         {
             "rank": 3,
@@ -36,7 +36,7 @@
             "rank": 6,
             "manager": "orvil matos",
             "team": "Relegation Loading..",
-            "points": 987
+            "points": 983
         },
         {
             "rank": 7,
@@ -3473,6 +3473,10 @@
                     {
                         "gameweek": 16,
                         "points": 133
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 1
@@ -3497,6 +3501,10 @@
                     {
                         "gameweek": 16,
                         "points": 110
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 2
@@ -3521,6 +3529,10 @@
                     {
                         "gameweek": 16,
                         "points": 102
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 3
@@ -3545,6 +3557,10 @@
                     {
                         "gameweek": 16,
                         "points": 86
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 4
@@ -3569,6 +3585,10 @@
                     {
                         "gameweek": 16,
                         "points": 96
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 5
@@ -3593,6 +3613,10 @@
                     {
                         "gameweek": 16,
                         "points": 97
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 6
@@ -3617,6 +3641,10 @@
                     {
                         "gameweek": 16,
                         "points": 89
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 7
@@ -3641,6 +3669,10 @@
                     {
                         "gameweek": 16,
                         "points": 78
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 8
@@ -3665,6 +3697,10 @@
                     {
                         "gameweek": 16,
                         "points": 77
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 9
@@ -3689,6 +3725,10 @@
                     {
                         "gameweek": 16,
                         "points": 94
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 10
@@ -3713,6 +3753,10 @@
                     {
                         "gameweek": 16,
                         "points": 85
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 11
@@ -3737,6 +3781,10 @@
                     {
                         "gameweek": 16,
                         "points": 82
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 12
@@ -3761,6 +3809,10 @@
                     {
                         "gameweek": 16,
                         "points": 78
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 13
@@ -3785,6 +3837,10 @@
                     {
                         "gameweek": 16,
                         "points": 72
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 14
@@ -3809,6 +3865,10 @@
                     {
                         "gameweek": 16,
                         "points": 79
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 15
@@ -3833,6 +3893,10 @@
                     {
                         "gameweek": 16,
                         "points": 81
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 16
@@ -3857,6 +3921,10 @@
                     {
                         "gameweek": 16,
                         "points": 87
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 17
@@ -3881,6 +3949,10 @@
                     {
                         "gameweek": 16,
                         "points": 62
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 18
@@ -3905,6 +3977,10 @@
                     {
                         "gameweek": 16,
                         "points": 61
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 19
@@ -3929,6 +4005,10 @@
                     {
                         "gameweek": 16,
                         "points": 84
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 20
@@ -3953,6 +4033,10 @@
                     {
                         "gameweek": 16,
                         "points": 94
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 21
@@ -3977,6 +4061,10 @@
                     {
                         "gameweek": 16,
                         "points": 79
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 22
@@ -4001,6 +4089,10 @@
                     {
                         "gameweek": 16,
                         "points": 77
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 23
@@ -4025,6 +4117,10 @@
                     {
                         "gameweek": 16,
                         "points": 76
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 24
@@ -4049,6 +4145,10 @@
                     {
                         "gameweek": 16,
                         "points": 83
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 25
@@ -4073,6 +4173,10 @@
                     {
                         "gameweek": 16,
                         "points": 81
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 26
@@ -4097,6 +4201,10 @@
                     {
                         "gameweek": 16,
                         "points": 72
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 27
@@ -4121,6 +4229,10 @@
                     {
                         "gameweek": 16,
                         "points": 93
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 28
@@ -4145,6 +4257,10 @@
                     {
                         "gameweek": 16,
                         "points": 67
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 29
@@ -4169,6 +4285,10 @@
                     {
                         "gameweek": 16,
                         "points": 46
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 30
@@ -4193,6 +4313,10 @@
                     {
                         "gameweek": 16,
                         "points": 70
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 31
@@ -4217,6 +4341,10 @@
                     {
                         "gameweek": 16,
                         "points": 68
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 32
@@ -4241,6 +4369,10 @@
                     {
                         "gameweek": 16,
                         "points": 71
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 33
@@ -4265,6 +4397,10 @@
                     {
                         "gameweek": 16,
                         "points": 59
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 34
@@ -4289,6 +4425,10 @@
                     {
                         "gameweek": 16,
                         "points": 52
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 35
@@ -4313,6 +4453,10 @@
                     {
                         "gameweek": 16,
                         "points": 71
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 36
@@ -4337,6 +4481,10 @@
                     {
                         "gameweek": 16,
                         "points": 54
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 37
@@ -4361,6 +4509,10 @@
                     {
                         "gameweek": 16,
                         "points": 58
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 38
@@ -4385,6 +4537,10 @@
                     {
                         "gameweek": 16,
                         "points": 70
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 39
@@ -4409,6 +4565,10 @@
                     {
                         "gameweek": 16,
                         "points": 47
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 0
                     }
                 ],
                 "rank": 40
