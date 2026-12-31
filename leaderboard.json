@@ -1,6 +1,6 @@
 {
     "league_name": "Feni-tasy Premier League \ud83c\udf79\u26bd",
-    "last_updated": "31 December 2026 04:12",
+    "last_updated": "31 December 2026 13:38",
     "overall": [
         {
             "rank": 1,
@@ -10,15 +10,15 @@
         },
         {
             "rank": 2,
-            "manager": "Binod Dahal",
-            "team": "Everest XI",
-            "points": 1147
-        },
-        {
-            "rank": 3,
             "manager": "Belinda D Souza",
             "team": "FC Unbothered \ufffd",
             "points": 1144
+        },
+        {
+            "rank": 3,
+            "manager": "Binod Dahal",
+            "team": "Everest XI",
+            "points": 1143
         },
         {
             "rank": 4,
@@ -30,13 +30,13 @@
             "rank": 5,
             "manager": "granville braganza",
             "team": "A350",
-            "points": 1139
+            "points": 1137
         },
         {
             "rank": 6,
             "manager": "orvil matos",
             "team": "Relegation Loading..",
-            "points": 1119
+            "points": 1115
         },
         {
             "rank": 7,
@@ -48,7 +48,7 @@
             "rank": 8,
             "manager": "Glen sequeira",
             "team": "GFS United",
-            "points": 1096
+            "points": 1092
         },
         {
             "rank": 9,
@@ -60,31 +60,31 @@
             "rank": 10,
             "manager": "Lynaldo Costa",
             "team": "Pitu Echelons",
-            "points": 1076
+            "points": 1082
         },
         {
             "rank": 11,
             "manager": "Cliffton Barbosa",
             "team": "CSB UTD",
-            "points": 1075
+            "points": 1076
         },
         {
             "rank": 12,
-            "manager": "Valdivia Rose Braganza",
-            "team": "Bend it like Bazinga",
-            "points": 1066
+            "manager": "Kevin Almeida",
+            "team": "Ke-Win de Blue",
+            "points": 1068
         },
         {
             "rank": 13,
-            "manager": "Kevin Almeida",
-            "team": "Ke-Win de Blue",
-            "points": 1066
+            "manager": "Kevin Fernandes",
+            "team": "Myles Ahead",
+            "points": 1067
         },
         {
             "rank": 14,
-            "manager": "Kevin Fernandes",
-            "team": "Myles Ahead",
-            "points": 1065
+            "manager": "Valdivia Rose Braganza",
+            "team": "Bend it like Bazinga",
+            "points": 1062
         },
         {
             "rank": 15,
@@ -100,27 +100,27 @@
         },
         {
             "rank": 17,
-            "manager": "Pelvino Da costa",
-            "team": "glory glory manutd..",
-            "points": 1045
-        },
-        {
-            "rank": 18,
             "manager": "Rozwin Antao",
             "team": "Change the Name",
             "points": 1044
         },
         {
-            "rank": 19,
+            "rank": 18,
             "manager": "Adrino Fernandes",
             "team": "BiG BaNaNa's",
+            "points": 1043
+        },
+        {
+            "rank": 19,
+            "manager": "Pelvino Da costa",
+            "team": "glory glory manutd..",
             "points": 1041
         },
         {
             "rank": 20,
             "manager": "Savio Fernandes",
             "team": "Gunners-Champions14",
-            "points": 1033
+            "points": 1035
         },
         {
             "rank": 21,
@@ -138,7 +138,7 @@
             "rank": 23,
             "manager": "Jonathan Fernandes",
             "team": "CypriotUzzo",
-            "points": 1013
+            "points": 1011
         },
         {
             "rank": 24,
@@ -150,7 +150,7 @@
             "rank": 25,
             "manager": "jericho Fernandes",
             "team": "Anonymous XI",
-            "points": 1004
+            "points": 1002
         },
         {
             "rank": 26,
@@ -162,37 +162,37 @@
             "rank": 27,
             "manager": "Agnel D",
             "team": "Agnelo",
-            "points": 979
+            "points": 981
         },
         {
             "rank": 28,
-            "manager": "Irish Viegas",
-            "team": "Dai Dai",
-            "points": 960
+            "manager": "Xerino Pereira",
+            "team": "Pereira 11",
+            "points": 964
         },
         {
             "rank": 29,
-            "manager": "Ramiro Rodrigues",
-            "team": "nunu boys",
-            "points": 952
+            "manager": "Irish Viegas",
+            "team": "Dai Dai",
+            "points": 961
         },
         {
             "rank": 30,
             "manager": "Vivancio Dias",
             "team": "cauliflower",
-            "points": 947
+            "points": 952
         },
         {
             "rank": 31,
-            "manager": "Xerino Pereira",
-            "team": "Pereira 11",
-            "points": 946
+            "manager": "Ramiro Rodrigues",
+            "team": "nunu boys",
+            "points": 952
         },
         {
             "rank": 32,
             "manager": "Nathan Rebelo",
             "team": "Island Boy",
-            "points": 944
+            "points": 950
         },
         {
             "rank": 33,
@@ -204,7 +204,7 @@
             "rank": 34,
             "manager": "Alister Costa",
             "team": "GoalDigg3rs!\ufffd",
-            "points": 913
+            "points": 911
         },
         {
             "rank": 35,
@@ -216,31 +216,31 @@
             "rank": 36,
             "manager": "Terancio Fernandes",
             "team": "MI.RA.KA 11",
-            "points": 896
+            "points": 897
         },
         {
             "rank": 37,
             "manager": "Cancio Fernandes",
             "team": "x Merc Benzo x",
-            "points": 871
+            "points": 872
         },
         {
             "rank": 38,
             "manager": "Tyrus Dsouza",
             "team": "Ha-Cunha Matata",
-            "points": 849
+            "points": 851
         },
         {
             "rank": 39,
             "manager": "Petron Fernandes",
             "team": "Skulldustz",
-            "points": 833
+            "points": 831
         },
         {
             "rank": 40,
             "manager": "Elroy Pereira",
             "team": "Elroy 01",
-            "points": 777
+            "points": 782
         }
     ],
     "months": {
@@ -422,22 +422,6 @@
                 "rank": 11
             },
             {
-                "manager": "Binod Dahal",
-                "team": "Everest XI",
-                "points": 152,
-                "gameweeks": [
-                    {
-                        "gameweek": 1,
-                        "points": 55
-                    },
-                    {
-                        "gameweek": 2,
-                        "points": 97
-                    }
-                ],
-                "rank": 12
-            },
-            {
                 "manager": "Belinda D Souza",
                 "team": "FC Unbothered \ufffd",
                 "points": 152,
@@ -449,6 +433,22 @@
                     {
                         "gameweek": 2,
                         "points": 112
+                    }
+                ],
+                "rank": 12
+            },
+            {
+                "manager": "Binod Dahal",
+                "team": "Everest XI",
+                "points": 152,
+                "gameweeks": [
+                    {
+                        "gameweek": 1,
+                        "points": 55
+                    },
+                    {
+                        "gameweek": 2,
+                        "points": 97
                     }
                 ],
                 "rank": 13
@@ -3456,7 +3456,7 @@
             {
                 "manager": "Binod Dahal",
                 "team": "Everest XI",
-                "points": 454,
+                "points": 451,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -3480,7 +3480,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 82
+                        "points": 79
                     }
                 ],
                 "rank": 1
@@ -3488,7 +3488,7 @@
             {
                 "manager": "Clint Luis",
                 "team": "Puchu XI",
-                "points": 449,
+                "points": 447,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -3512,7 +3512,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 77
+                        "points": 75
                     }
                 ],
                 "rank": 2
@@ -3520,7 +3520,7 @@
             {
                 "manager": "Nestor Dsilva",
                 "team": "Take It Eze",
-                "points": 438,
+                "points": 437,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -3544,7 +3544,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 80
+                        "points": 79
                     }
                 ],
                 "rank": 3
@@ -3552,7 +3552,7 @@
             {
                 "manager": "granville braganza",
                 "team": "A350",
-                "points": 422,
+                "points": 419,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -3576,7 +3576,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 61
+                        "points": 58
                     }
                 ],
                 "rank": 4
@@ -3584,7 +3584,7 @@
             {
                 "manager": "orvil matos",
                 "team": "Relegation Loading..",
-                "points": 407,
+                "points": 403,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -3608,7 +3608,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 65
+                        "points": 61
                     }
                 ],
                 "rank": 5
@@ -3616,7 +3616,7 @@
             {
                 "manager": "Dylan Miranda",
                 "team": "404 Root",
-                "points": 405,
+                "points": 403,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -3640,7 +3640,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 87
+                        "points": 85
                     }
                 ],
                 "rank": 6
@@ -3648,7 +3648,7 @@
             {
                 "manager": "Glen sequeira",
                 "team": "GFS United",
-                "points": 403,
+                "points": 399,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -3672,7 +3672,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 77
+                        "points": 73
                     }
                 ],
                 "rank": 7
@@ -3712,7 +3712,7 @@
             {
                 "manager": "Alister Godinho",
                 "team": "BoomBoy",
-                "points": 391,
+                "points": 392,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -3736,7 +3736,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 63
+                        "points": 64
                     }
                 ],
                 "rank": 9
@@ -3744,7 +3744,7 @@
             {
                 "manager": "Pelvino Da costa",
                 "team": "glory glory manutd..",
-                "points": 386,
+                "points": 382,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -3768,7 +3768,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 67
+                        "points": 63
                     }
                 ],
                 "rank": 10
@@ -3776,7 +3776,7 @@
             {
                 "manager": "Aldridge Samuel",
                 "team": "Bruno Dos Tres",
-                "points": 383,
+                "points": 382,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -3800,7 +3800,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 58
+                        "points": 57
                     }
                 ],
                 "rank": 11
@@ -3808,7 +3808,7 @@
             {
                 "manager": "Belinda D Souza",
                 "team": "FC Unbothered \ufffd",
-                "points": 382,
+                "points": 381,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -3832,7 +3832,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 68
+                        "points": 67
                     }
                 ],
                 "rank": 12
@@ -3840,7 +3840,7 @@
             {
                 "manager": "Petron Fernandes",
                 "team": "Skulldustz",
-                "points": 379,
+                "points": 378,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -3864,47 +3864,15 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 52
+                        "points": 51
                     }
                 ],
                 "rank": 13
             },
             {
-                "manager": "Valdivia Rose Braganza",
-                "team": "Bend it like Bazinga",
-                "points": 375,
-                "gameweeks": [
-                    {
-                        "gameweek": 13,
-                        "points": 61
-                    },
-                    {
-                        "gameweek": 14,
-                        "points": 38
-                    },
-                    {
-                        "gameweek": 15,
-                        "points": 45
-                    },
-                    {
-                        "gameweek": 16,
-                        "points": 70
-                    },
-                    {
-                        "gameweek": 17,
-                        "points": 59
-                    },
-                    {
-                        "gameweek": 18,
-                        "points": 102
-                    }
-                ],
-                "rank": 14
-            },
-            {
                 "manager": "Eurico Viegas",
                 "team": "Sandlole FC",
-                "points": 372,
+                "points": 373,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -3928,7 +3896,39 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 51
+                        "points": 52
+                    }
+                ],
+                "rank": 14
+            },
+            {
+                "manager": "Valdivia Rose Braganza",
+                "team": "Bend it like Bazinga",
+                "points": 370,
+                "gameweeks": [
+                    {
+                        "gameweek": 13,
+                        "points": 61
+                    },
+                    {
+                        "gameweek": 14,
+                        "points": 38
+                    },
+                    {
+                        "gameweek": 15,
+                        "points": 45
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 70
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 59
+                    },
+                    {
+                        "gameweek": 18,
+                        "points": 97
                     }
                 ],
                 "rank": 15
@@ -3936,7 +3936,7 @@
             {
                 "manager": "Myron Almeida",
                 "team": "Sweet As Kiwis",
-                "points": 369,
+                "points": 368,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -3960,47 +3960,15 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 68
+                        "points": 67
                     }
                 ],
                 "rank": 16
             },
             {
-                "manager": "Jonathan Fernandes",
-                "team": "CypriotUzzo",
-                "points": 364,
-                "gameweeks": [
-                    {
-                        "gameweek": 13,
-                        "points": 38
-                    },
-                    {
-                        "gameweek": 14,
-                        "points": 62
-                    },
-                    {
-                        "gameweek": 15,
-                        "points": 56
-                    },
-                    {
-                        "gameweek": 16,
-                        "points": 77
-                    },
-                    {
-                        "gameweek": 17,
-                        "points": 62
-                    },
-                    {
-                        "gameweek": 18,
-                        "points": 69
-                    }
-                ],
-                "rank": 17
-            },
-            {
                 "manager": "Kevin Fernandes",
                 "team": "Myles Ahead",
-                "points": 363,
+                "points": 364,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -4024,10 +3992,10 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 62
+                        "points": 63
                     }
                 ],
-                "rank": 18
+                "rank": 17
             },
             {
                 "manager": "Jason Fernandes",
@@ -4059,12 +4027,12 @@
                         "points": 38
                     }
                 ],
-                "rank": 19
+                "rank": 18
             },
             {
                 "manager": "Kevin Almeida",
                 "team": "Ke-Win de Blue",
-                "points": 360,
+                "points": 361,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -4088,15 +4056,15 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 52
+                        "points": 53
                     }
                 ],
-                "rank": 20
+                "rank": 19
             },
             {
-                "manager": "Ramiro Rodrigues",
-                "team": "nunu boys",
-                "points": 359,
+                "manager": "Jonathan Fernandes",
+                "team": "CypriotUzzo",
+                "points": 361,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -4104,31 +4072,31 @@
                     },
                     {
                         "gameweek": 14,
-                        "points": 57
+                        "points": 62
                     },
                     {
                         "gameweek": 15,
-                        "points": 54
+                        "points": 56
                     },
                     {
                         "gameweek": 16,
-                        "points": 67
+                        "points": 77
                     },
                     {
                         "gameweek": 17,
-                        "points": 69
+                        "points": 62
                     },
                     {
                         "gameweek": 18,
-                        "points": 74
+                        "points": 66
                     }
                 ],
-                "rank": 21
+                "rank": 20
             },
             {
                 "manager": "Agnel D",
                 "team": "Agnelo",
-                "points": 358,
+                "points": 360,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -4152,7 +4120,39 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 51
+                        "points": 53
+                    }
+                ],
+                "rank": 21
+            },
+            {
+                "manager": "Ramiro Rodrigues",
+                "team": "nunu boys",
+                "points": 358,
+                "gameweeks": [
+                    {
+                        "gameweek": 13,
+                        "points": 38
+                    },
+                    {
+                        "gameweek": 14,
+                        "points": 57
+                    },
+                    {
+                        "gameweek": 15,
+                        "points": 54
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 67
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 69
+                    },
+                    {
+                        "gameweek": 18,
+                        "points": 73
                     }
                 ],
                 "rank": 22
@@ -4160,7 +4160,7 @@
             {
                 "manager": "Darwin Fernandes",
                 "team": "ElectroB\u00f9zz",
-                "points": 356,
+                "points": 355,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -4184,7 +4184,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 71
+                        "points": 70
                     }
                 ],
                 "rank": 23
@@ -4192,7 +4192,7 @@
             {
                 "manager": "Adrino Fernandes",
                 "team": "BiG BaNaNa's",
-                "points": 351,
+                "points": 352,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -4216,7 +4216,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 53
+                        "points": 54
                     }
                 ],
                 "rank": 24
@@ -4254,105 +4254,41 @@
                 "rank": 25
             },
             {
-                "manager": "clyde dias",
-                "team": "ForBetoOrForWirtz \ufffd",
-                "points": 348,
+                "manager": "Xerino Pereira",
+                "team": "Pereira 11",
+                "points": 351,
                 "gameweeks": [
                     {
                         "gameweek": 13,
-                        "points": 79
-                    },
-                    {
-                        "gameweek": 14,
-                        "points": 37
-                    },
-                    {
-                        "gameweek": 15,
-                        "points": 57
-                    },
-                    {
-                        "gameweek": 16,
-                        "points": 72
-                    },
-                    {
-                        "gameweek": 17,
                         "points": 44
                     },
                     {
+                        "gameweek": 14,
+                        "points": 62
+                    },
+                    {
+                        "gameweek": 15,
+                        "points": 69
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 62
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 56
+                    },
+                    {
                         "gameweek": 18,
-                        "points": 59
+                        "points": 58
                     }
                 ],
                 "rank": 26
             },
             {
-                "manager": "Cliffton Barbosa",
-                "team": "CSB UTD",
-                "points": 347,
-                "gameweeks": [
-                    {
-                        "gameweek": 13,
-                        "points": 48
-                    },
-                    {
-                        "gameweek": 14,
-                        "points": 42
-                    },
-                    {
-                        "gameweek": 15,
-                        "points": 57
-                    },
-                    {
-                        "gameweek": 16,
-                        "points": 81
-                    },
-                    {
-                        "gameweek": 17,
-                        "points": 68
-                    },
-                    {
-                        "gameweek": 18,
-                        "points": 51
-                    }
-                ],
-                "rank": 27
-            },
-            {
-                "manager": "jericho Fernandes",
-                "team": "Anonymous XI",
-                "points": 346,
-                "gameweeks": [
-                    {
-                        "gameweek": 13,
-                        "points": 31
-                    },
-                    {
-                        "gameweek": 14,
-                        "points": 59
-                    },
-                    {
-                        "gameweek": 15,
-                        "points": 62
-                    },
-                    {
-                        "gameweek": 16,
-                        "points": 84
-                    },
-                    {
-                        "gameweek": 17,
-                        "points": 46
-                    },
-                    {
-                        "gameweek": 18,
-                        "points": 64
-                    }
-                ],
-                "rank": 28
-            },
-            {
                 "manager": "Lynaldo Costa",
                 "team": "Pitu Echelons",
-                "points": 343,
+                "points": 349,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -4376,10 +4312,106 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 45
+                        "points": 51
+                    }
+                ],
+                "rank": 27
+            },
+            {
+                "manager": "Cliffton Barbosa",
+                "team": "CSB UTD",
+                "points": 348,
+                "gameweeks": [
+                    {
+                        "gameweek": 13,
+                        "points": 48
+                    },
+                    {
+                        "gameweek": 14,
+                        "points": 42
+                    },
+                    {
+                        "gameweek": 15,
+                        "points": 57
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 81
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 68
+                    },
+                    {
+                        "gameweek": 18,
+                        "points": 52
+                    }
+                ],
+                "rank": 28
+            },
+            {
+                "manager": "clyde dias",
+                "team": "ForBetoOrForWirtz \ufffd",
+                "points": 347,
+                "gameweeks": [
+                    {
+                        "gameweek": 13,
+                        "points": 79
+                    },
+                    {
+                        "gameweek": 14,
+                        "points": 37
+                    },
+                    {
+                        "gameweek": 15,
+                        "points": 57
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 72
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 44
+                    },
+                    {
+                        "gameweek": 18,
+                        "points": 58
                     }
                 ],
                 "rank": 29
+            },
+            {
+                "manager": "jericho Fernandes",
+                "team": "Anonymous XI",
+                "points": 343,
+                "gameweeks": [
+                    {
+                        "gameweek": 13,
+                        "points": 31
+                    },
+                    {
+                        "gameweek": 14,
+                        "points": 59
+                    },
+                    {
+                        "gameweek": 15,
+                        "points": 62
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 84
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 46
+                    },
+                    {
+                        "gameweek": 18,
+                        "points": 61
+                    }
+                ],
+                "rank": 30
             },
             {
                 "manager": "Tyrus Dsouza",
@@ -4411,44 +4443,12 @@
                         "points": 80
                     }
                 ],
-                "rank": 30
-            },
-            {
-                "manager": "Xerino Pereira",
-                "team": "Pereira 11",
-                "points": 334,
-                "gameweeks": [
-                    {
-                        "gameweek": 13,
-                        "points": 44
-                    },
-                    {
-                        "gameweek": 14,
-                        "points": 62
-                    },
-                    {
-                        "gameweek": 15,
-                        "points": 69
-                    },
-                    {
-                        "gameweek": 16,
-                        "points": 62
-                    },
-                    {
-                        "gameweek": 17,
-                        "points": 56
-                    },
-                    {
-                        "gameweek": 18,
-                        "points": 41
-                    }
-                ],
                 "rank": 31
             },
             {
                 "manager": "Vivancio Dias",
                 "team": "cauliflower",
-                "points": 323,
+                "points": 327,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -4472,7 +4472,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 40
+                        "points": 44
                     }
                 ],
                 "rank": 32
@@ -4480,7 +4480,7 @@
             {
                 "manager": "Alister Costa",
                 "team": "GoalDigg3rs!\ufffd",
-                "points": 320,
+                "points": 318,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -4504,7 +4504,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 45
+                        "points": 43
                     }
                 ],
                 "rank": 33
@@ -4512,7 +4512,7 @@
             {
                 "manager": "Rozwin Antao",
                 "team": "Change the Name",
-                "points": 317,
+                "points": 316,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -4536,7 +4536,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 53
+                        "points": 52
                     }
                 ],
                 "rank": 34
@@ -4574,9 +4574,41 @@
                 "rank": 35
             },
             {
+                "manager": "Nathan Rebelo",
+                "team": "Island Boy",
+                "points": 311,
+                "gameweeks": [
+                    {
+                        "gameweek": 13,
+                        "points": 50
+                    },
+                    {
+                        "gameweek": 14,
+                        "points": 47
+                    },
+                    {
+                        "gameweek": 15,
+                        "points": 48
+                    },
+                    {
+                        "gameweek": 16,
+                        "points": 68
+                    },
+                    {
+                        "gameweek": 17,
+                        "points": 58
+                    },
+                    {
+                        "gameweek": 18,
+                        "points": 40
+                    }
+                ],
+                "rank": 36
+            },
+            {
                 "manager": "Shaina Silveira",
                 "team": "No more pep talks",
-                "points": 309,
+                "points": 308,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -4600,10 +4632,10 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 68
+                        "points": 67
                     }
                 ],
-                "rank": 36
+                "rank": 37
             },
             {
                 "manager": "Terancio Fernandes",
@@ -4635,44 +4667,12 @@
                         "points": 57
                     }
                 ],
-                "rank": 37
-            },
-            {
-                "manager": "Nathan Rebelo",
-                "team": "Island Boy",
-                "points": 304,
-                "gameweeks": [
-                    {
-                        "gameweek": 13,
-                        "points": 50
-                    },
-                    {
-                        "gameweek": 14,
-                        "points": 47
-                    },
-                    {
-                        "gameweek": 15,
-                        "points": 48
-                    },
-                    {
-                        "gameweek": 16,
-                        "points": 68
-                    },
-                    {
-                        "gameweek": 17,
-                        "points": 58
-                    },
-                    {
-                        "gameweek": 18,
-                        "points": 33
-                    }
-                ],
                 "rank": 38
             },
             {
                 "manager": "Elroy Pereira",
                 "team": "Elroy 01",
-                "points": 300,
+                "points": 305,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -4696,7 +4696,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 52
+                        "points": 57
                     }
                 ],
                 "rank": 39
@@ -4704,7 +4704,7 @@
             {
                 "manager": "Cancio Fernandes",
                 "team": "x Merc Benzo x",
-                "points": 267,
+                "points": 269,
                 "gameweeks": [
                     {
                         "gameweek": 13,
@@ -4728,7 +4728,7 @@
                     },
                     {
                         "gameweek": 18,
-                        "points": 72
+                        "points": 74
                     }
                 ],
                 "rank": 40
